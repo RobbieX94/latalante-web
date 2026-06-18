@@ -33,7 +33,12 @@ export function Nav() {
                 {item.label}
               </a>
             ) : (
-              <Link key={item.to} to={item.to} className={styles.link}>
+              <Link
+                key={item.to}
+                to={item.to}
+                className={`${styles.link} ${pathname === item.to ? styles.active : ""}`}
+                aria-current={pathname === item.to ? "page" : undefined}
+              >
                 {item.label}
               </Link>
             )

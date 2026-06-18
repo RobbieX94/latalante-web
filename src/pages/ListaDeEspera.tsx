@@ -1,5 +1,6 @@
 import { waitlist, img } from "../data/site";
 import { Reveal } from "../components/ui/Reveal";
+import { MaskReveal } from "../components/ui/MaskReveal";
 import { WaitlistForm } from "../components/ui/WaitlistForm";
 import styles from "./ListaDeEspera.module.css";
 
@@ -32,11 +33,11 @@ export default function ListaDeEspera() {
           <Reveal>
             <p className="label">{waitlist.label}</p>
           </Reveal>
-          <Reveal delay={0.06}>
-            <h1 className={styles.title}>
+          <MaskReveal as="h1" className={styles.title} delay={0.06}>
+            <>
               Sé de los <span className={styles.italic}>primeros</span>
-            </h1>
-          </Reveal>
+            </>
+          </MaskReveal>
           <Reveal delay={0.12}>
             <p className={styles.body}>{waitlist.body}</p>
           </Reveal>

@@ -1,4 +1,5 @@
 import { Reveal } from "../ui/Reveal";
+import { MaskReveal } from "../ui/MaskReveal";
 import { Marquee } from "../ui/Marquee";
 import styles from "./Manifesto.module.css";
 
@@ -21,11 +22,11 @@ export function Manifesto() {
               No vestimos cabezas.
             </p>
           </Reveal>
-          <Reveal delay={0.1}>
-            <h2 className={styles.statement}>
+          <MaskReveal as="h2" className={styles.statement} delay={0.1}>
+            <>
               Coronamos <span className={styles.italicGold}>personajes</span>.
-            </h2>
-          </Reveal>
+            </>
+          </MaskReveal>
           <Reveal delay={0.2}>
             <p className={styles.body}>
               L'Atalante nace entre lo clásico y lo onírico, entre el mar y la

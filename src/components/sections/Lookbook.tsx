@@ -1,5 +1,6 @@
 import { lookbook } from "../../data/site";
 import { Reveal } from "../ui/Reveal";
+import { MaskReveal } from "../ui/MaskReveal";
 import styles from "./Lookbook.module.css";
 
 export function Lookbook() {
@@ -7,9 +8,9 @@ export function Lookbook() {
     <section className={`section ${styles.lookbook}`} id="lookbook">
       <div className="container">
         <header className={styles.head}>
-          <Reveal>
-            <h2 className={styles.title}>Lookbook</h2>
-          </Reveal>
+          <MaskReveal as="h2" className={styles.title}>
+            Lookbook
+          </MaskReveal>
           <Reveal delay={0.08}>
             <p className={styles.sub}>
               Cada imagen, un fotograma. El destello azul en la noche.

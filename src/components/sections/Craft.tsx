@@ -1,5 +1,6 @@
 import { craftSteps, img } from "../../data/site";
 import { Reveal } from "../ui/Reveal";
+import { MaskReveal } from "../ui/MaskReveal";
 import styles from "./Craft.module.css";
 
 export function Craft() {
@@ -15,11 +16,11 @@ export function Craft() {
           <Reveal>
             <p className="label">El Oficio</p>
           </Reveal>
-          <Reveal delay={0.08}>
-            <h2 className={styles.title}>
+          <MaskReveal as="h2" className={styles.title} delay={0.08}>
+            <>
               Cuatro gestos, <span className={styles.italic}>una pieza</span>.
-            </h2>
-          </Reveal>
+            </>
+          </MaskReveal>
           <Reveal delay={0.14}>
             <p className={styles.intro}>
               Cada gorra recorre el taller a mano. Estas son las cuatro etapas

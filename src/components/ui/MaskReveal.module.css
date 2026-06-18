@@ -1,0 +1,11 @@
+.clip {
+  display: block;
+  overflow: hidden;
+  /* small breathing room so descenders/italics aren't clipped */
+  padding-bottom: 0.12em;
+  margin-bottom: -0.12em;
+}
+.inner {
+  display: block;
+  will-change: transform;
+}

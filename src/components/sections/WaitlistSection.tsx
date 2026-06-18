@@ -1,5 +1,6 @@
 import { waitlist, img } from "../../data/site";
 import { Reveal } from "../ui/Reveal";
+import { MaskReveal } from "../ui/MaskReveal";
 import { WaitlistForm } from "../ui/WaitlistForm";
 import styles from "./WaitlistSection.module.css";
 
@@ -15,9 +16,9 @@ export function WaitlistSection() {
         <Reveal>
           <p className="label">{waitlist.label}</p>
         </Reveal>
-        <Reveal delay={0.06}>
-          <h2 className={styles.title}>{waitlist.title}</h2>
-        </Reveal>
+        <MaskReveal as="h2" className={styles.title} delay={0.06}>
+          {waitlist.title}
+        </MaskReveal>
         <Reveal delay={0.12}>
           <p className={styles.body}>{waitlist.body}</p>
         </Reveal>

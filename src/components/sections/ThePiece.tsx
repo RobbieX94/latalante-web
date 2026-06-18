@@ -1,16 +1,32 @@
+import { useRef } from "react";
+import { motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { piece, img } from "../../data/site";
 import { Reveal } from "../ui/Reveal";
+import { MaskReveal } from "../ui/MaskReveal";
 import { CTA } from "../ui/CTA";
 import styles from "./ThePiece.module.css";
 
 export function ThePiece() {
+  const ref = useRef<HTMLDivElement>(null);
+  const reduced = useReducedMotion();
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ["start end", "end start"],
+  });
+  const y = useTransform(scrollYProgress, [0, 1], reduced ? ["0%", "0%"] : ["7%", "-7%"]);
+
   return (
     <section className={`section ${styles.piece}`} id="la-pieza">
       <div className={`container ${styles.grid}`}>
-        <div className={styles.media}>
+        <div className={styles.media} ref={ref}>
           <Reveal y={40}>
             <figure className={styles.figure}>
-              <img src={img.closeup} alt="Primer plano de la visera azul translúcida y el bordado en oro de la gorra" />
+              <motion.img
+                style={{ y, scale: 1.12 }}
+                src={img.closeup}
+                alt="Primer plano de la visera azul translúcida y el bordado en oro de la gorra"
+                decoding="async"
+              />
             </figure>
           </Reveal>
           <div className={styles.glow} aria-hidden="true" />
@@ -20,9 +36,9 @@ export function ThePiece() {
           <Reveal>
             <p className={`label blue ${styles.label}`}>{piece.label}</p>
           </Reveal>
-          <Reveal delay={0.05}>
-            <h2 className={styles.title}>{piece.title}</h2>
-          </Reveal>
+          <MaskReveal as="h2" className={styles.title} delay={0.05}>
+            {piece.title}
+          </MaskReveal>
           <Reveal delay={0.1}>
             <p className={styles.body}>{piece.body}</p>
           </Reveal>

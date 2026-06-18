@@ -73,6 +73,13 @@
 .link:hover::after {
   transform: scaleX(1);
 }
+.active {
+  opacity: 1;
+  color: var(--gold);
+}
+.active::after {
+  transform: scaleX(1);
+}
 
 .actions {
   display: flex;

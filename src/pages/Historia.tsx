@@ -1,5 +1,6 @@
 import { story, img } from "../data/site";
 import { Reveal } from "../components/ui/Reveal";
+import { MaskReveal } from "../components/ui/MaskReveal";
 import { CTA } from "../components/ui/CTA";
 import styles from "./Historia.module.css";
 
@@ -15,9 +16,9 @@ export default function Historia() {
           <Reveal>
             <p className="label">La Historia</p>
           </Reveal>
-          <Reveal delay={0.08}>
-            <h1 className={styles.title}>{story.title}</h1>
-          </Reveal>
+          <MaskReveal as="h1" className={styles.title} delay={0.08}>
+            {story.title}
+          </MaskReveal>
           <Reveal delay={0.14}>
             <p className={styles.lede}>{story.lede}</p>
           </Reveal>
