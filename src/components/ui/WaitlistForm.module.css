@@ -1,0 +1,113 @@
+.form {
+  width: 100%;
+  max-width: 520px;
+}
+
+.field {
+  display: flex;
+  gap: 0.5rem;
+  background: var(--bg-2);
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  padding: 0.4rem 0.4rem 0.4rem 0.4rem;
+  transition: border-color 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+}
+.field:focus-within {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(232, 167, 7, 0.16);
+}
+
+.input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  color: var(--ink);
+  font-size: var(--step-0);
+  padding: 0.7rem 0.9rem;
+  letter-spacing: 0.01em;
+}
+.input::placeholder {
+  color: var(--muted);
+}
+.input:focus {
+  outline: none;
+}
+.inputError {
+  color: #ff8e7a;
+}
+
+.submit {
+  flex: 0 0 auto;
+  border-radius: 999px;
+  padding: 0.8rem 1.5rem;
+  background: linear-gradient(100deg, var(--gold), var(--gold-soft));
+  color: #150f02;
+  font-size: var(--step--1);
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transition: transform 0.4s var(--ease-out), box-shadow 0.4s var(--ease-out);
+}
+.submit:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 12px 30px -14px rgba(232, 167, 7, 0.8);
+}
+
+.error {
+  color: #ff8e7a;
+  font-size: var(--step--1);
+  margin-top: 0.7rem;
+  padding-left: 1rem;
+}
+
+.fine {
+  color: var(--muted);
+  font-size: var(--step--1);
+  margin-top: 0.85rem;
+  padding-left: 1rem;
+}
+
+.success {
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  padding: clamp(1.5rem, 1rem + 2vw, 2.4rem);
+  background:
+    radial-gradient(90% 120% at 50% 0%, rgba(45, 91, 255, 0.16), transparent 65%),
+    var(--bg-2);
+  max-width: 520px;
+}
+.tick {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: rgba(232, 167, 7, 0.14);
+  color: var(--gold);
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+.successTitle {
+  font-family: var(--font-display);
+  font-size: var(--step-2);
+  color: var(--linen);
+  margin-bottom: 0.4rem;
+}
+.successBody {
+  color: var(--muted);
+  font-size: var(--step-0);
+}
+
+@media (max-width: 540px) {
+  .field {
+    flex-direction: column;
+    border-radius: var(--radius);
+    padding: 0.5rem;
+  }
+  .submit {
+    width: 100%;
+    padding-block: 0.95rem;
+  }
+}

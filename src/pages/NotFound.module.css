@@ -1,0 +1,24 @@
+.page {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 1.2rem;
+  padding: var(--space-2xl) var(--gutter);
+}
+.title {
+  font-size: var(--step-4);
+  line-height: 1;
+  max-width: 18ch;
+}
+.italic {
+  font-style: italic;
+  color: var(--blue-bright);
+}
+.body {
+  color: var(--muted);
+  font-size: var(--step-1);
+  margin-bottom: 1rem;
+}

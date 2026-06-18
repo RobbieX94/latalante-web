@@ -1,0 +1,120 @@
+.footer {
+  border-top: 1px solid var(--line);
+  background:
+    radial-gradient(120% 90% at 50% 0%, rgba(45, 91, 255, 0.12), transparent 60%),
+    var(--bg);
+}
+
+.top {
+  padding: var(--space-2xl) var(--gutter) var(--space-xl);
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+.callout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.4rem;
+}
+.kicker {
+  font-size: var(--step--1);
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.title {
+  font-size: var(--step-4);
+  line-height: 0.98;
+}
+.italicBlue {
+  font-style: italic;
+  color: var(--blue-bright);
+}
+
+.grid {
+  max-width: var(--maxw);
+  margin-inline: auto;
+  padding: var(--space-l) var(--gutter);
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  gap: var(--space-l);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  letter-spacing: 0.14em;
+  color: var(--linen);
+}
+.logo {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+.note {
+  color: var(--muted);
+  font-size: var(--step--1);
+  margin-top: 0.6rem;
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+.col a,
+.brandCol {
+  color: var(--ink);
+  font-size: var(--step-0);
+}
+.col a {
+  opacity: 0.8;
+  transition: opacity 0.3s var(--ease-out), color 0.3s var(--ease-out);
+  width: fit-content;
+}
+.col a:hover {
+  opacity: 1;
+  color: var(--gold);
+}
+.colHead {
+  font-size: var(--step--1);
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  margin-bottom: 0.3rem;
+}
+.muted {
+  color: var(--muted-2);
+}
+
+.legal {
+  max-width: var(--maxw);
+  margin-inline: auto;
+  padding: var(--space-m) var(--gutter) var(--space-l);
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: var(--step--1);
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+@media (max-width: 720px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .brandCol {
+    grid-column: 1 / -1;
+  }
+  .legal {
+    flex-direction: column;
+    text-align: left;
+  }
+}
