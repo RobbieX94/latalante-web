@@ -15,7 +15,7 @@
 }
 .italic {
   font-style: italic;
-  color: var(--blue-bright);
+  color: var(--amber);
 }
 .body {
   color: var(--muted);

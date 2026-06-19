@@ -1,7 +1,7 @@
 .footer {
   border-top: 1px solid var(--line);
   background:
-    radial-gradient(120% 90% at 50% 0%, rgba(45, 91, 255, 0.12), transparent 60%),
+    radial-gradient(120% 90% at 50% 0%, rgba(236, 169, 2, 0.12), transparent 60%),
     var(--bg);
 }
 
@@ -27,9 +27,9 @@
   font-size: var(--step-4);
   line-height: 0.98;
 }
-.italicBlue {
+.italicAmber {
   font-style: italic;
-  color: var(--blue-bright);
+  color: var(--amber);
 }
 
 .grid {

@@ -10,7 +10,7 @@ export function Footer() {
         <div className={styles.callout}>
           <p className={styles.kicker}>La Primera Travesía</p>
           <h2 className={styles.title}>
-            Encendamos el <span className={styles.italicBlue}>destello</span>.
+            Encendamos el <span className={styles.italicAmber}>destello</span>.
           </h2>
           <CTA to="/lista-de-espera" variant="gold">
             Únete a la lista de espera

@@ -73,7 +73,7 @@
   border-radius: var(--radius);
   padding: clamp(1.5rem, 1rem + 2vw, 2.4rem);
   background:
-    radial-gradient(90% 120% at 50% 0%, rgba(45, 91, 255, 0.16), transparent 65%),
+    radial-gradient(90% 120% at 50% 0%, rgba(236, 169, 2, 0.16), transparent 65%),
     var(--bg-2);
   max-width: 520px;
 }

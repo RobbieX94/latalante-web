@@ -10,12 +10,12 @@ export function Manifesto() {
         items={[
           "Hecho a mano en España",
           "Edición numerada",
-          "El Destello Azul",
+          "El Destello",
           "Cosida a mano",
           "Nacido para la noche",
         ]}
       />
-      <section className={`section ${styles.manifesto}`}>
+      <section className={`section paper ${styles.manifesto}`}>
         <div className="container">
           <Reveal>
             <p className={styles.lede}>
@@ -31,8 +31,8 @@ export function Manifesto() {
             <p className={styles.body}>
               L'Atalante nace entre lo clásico y lo onírico, entre el mar y la
               noche. Una sombrerería de autor que confecciona cada pieza a mano,
-              con lino crudo, terciopelo y una visera azul que parece guardar luz
-              propia.
+              con lino crudo, terciopelo y un bordado en oro que parece guardar
+              luz propia.
             </p>
           </Reveal>
         </div>

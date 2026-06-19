@@ -13,7 +13,7 @@ export function Lookbook() {
           </MaskReveal>
           <Reveal delay={0.08}>
             <p className={styles.sub}>
-              Cada imagen, un fotograma. El destello azul en la noche.
+              Cada imagen, un fotograma. La luz ámbar en la noche.
             </p>
           </Reveal>
         </header>

@@ -45,7 +45,7 @@ export default function Historia() {
 
         <Reveal y={40} className={styles.figureWrap}>
           <figure className={styles.figure}>
-            <img src={img.portraitCream} alt="Retrato con la gorra de lino y visera azul bajo luz suave" />
+            <img src={img.portraitCream} alt="Retrato con la gorra de lino y bordado bajo luz suave" />
           </figure>
         </Reveal>
       </div>

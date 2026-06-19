@@ -1,33 +1,51 @@
 :root {
-  /* — Color: black drench + two signals — */
-  --bg: #0a0a0c;
-  --bg-2: #101015;
-  --bg-3: #16161c;
-  --ink: #ece7db;
-  --linen: #e9e2cf;
-  --muted: #9a958c;
-  --muted-2: #6c685f;
-  --gold: #e8a707;
-  --gold-soft: #d7a943;
-  --gold-deep: #9a6f06;
-  --blue: #2d5bff;
-  --blue-bright: #4f78ff;
-  --blue-deep: #0b3bd0;
-  --line: rgba(233, 226, 207, 0.12);
-  --line-strong: rgba(233, 226, 207, 0.22);
+  /* — Color: night-black canvas + beige paper + amber signal (no blue) — */
+  --noir: #0b0a08; /* warm near-black — the night */
+  --noir-2: #14110a; /* raised dark surface */
+  --noir-3: #1c1810; /* highest dark surface */
+  --beige: #e7ddc4; /* magazine paper */
+  --beige-2: #dccfae; /* deeper sand */
+  --beige-3: #f2ecdb; /* lightest paper */
+
+  /* legacy aliases (kept so existing var(--bg*) keep working) */
+  --bg: var(--noir);
+  --bg-2: var(--noir-2);
+  --bg-3: var(--noir-3);
+
+  --ink: #ece4d2; /* warm off-white body on dark */
+  --linen: #f2ead7; /* headlines on dark */
+  --ink-beige: #241b0d; /* body text on beige */
+  --linen-beige: #1a130a; /* headlines on beige */
+  --muted: #9b917f;
+  --muted-2: #6c6452;
+  --muted-beige: #6a5e44; /* secondary text on beige */
+
+  /* the single signal — the amber of the logo */
+  --amber: #eca902;
+  --amber-soft: #f3bc3b;
+  --amber-deep: #b87c04;
+  /* legacy gold aliases now resolve to amber */
+  --gold: var(--amber);
+  --gold-soft: var(--amber-soft);
+  --gold-deep: var(--amber-deep);
+
+  --line: rgba(236, 228, 210, 0.12);
+  --line-strong: rgba(236, 228, 210, 0.22);
+  --line-beige: rgba(36, 27, 13, 0.16); /* hairlines on beige */
+  --line-beige-strong: rgba(36, 27, 13, 0.28);
 
   /* — Type — */
-  --font-display: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
-  --font-body: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Fraunces", "Times New Roman", Georgia, serif;
+  --font-body: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
 
-  /* fluid type scale (ratio ~1.3) */
+  /* fluid type scale (ratio ~1.32) */
   --step--1: clamp(0.78rem, 0.74rem + 0.2vw, 0.86rem);
-  --step-0: clamp(0.94rem, 0.9rem + 0.2vw, 1rem);
-  --step-1: clamp(1.1rem, 1rem + 0.5vw, 1.35rem);
-  --step-2: clamp(1.5rem, 1.2rem + 1.4vw, 2.3rem);
-  --step-3: clamp(2.1rem, 1.5rem + 3vw, 3.6rem);
-  --step-4: clamp(3rem, 1.8rem + 6vw, 5.8rem);
-  --step-5: clamp(3.6rem, 1.8rem + 9vw, 8rem);
+  --step-0: clamp(0.95rem, 0.9rem + 0.22vw, 1.02rem);
+  --step-1: clamp(1.1rem, 1rem + 0.5vw, 1.4rem);
+  --step-2: clamp(1.5rem, 1.2rem + 1.4vw, 2.35rem);
+  --step-3: clamp(2.1rem, 1.5rem + 3vw, 3.7rem);
+  --step-4: clamp(3rem, 1.7rem + 6.4vw, 6rem);
+  --step-5: clamp(3.6rem, 1.4rem + 9.6vw, 8.6rem);
 
   /* — Spacing — */
   --space-xs: clamp(0.5rem, 0.4rem + 0.4vw, 0.75rem);
@@ -48,6 +66,7 @@
   --z-nav: 200;
   --z-overlay: 300;
   --z-modal: 400;
+  --z-preloader: 500;
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);

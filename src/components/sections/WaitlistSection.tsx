@@ -8,7 +8,7 @@ export function WaitlistSection() {
   return (
     <section className={styles.wl} id="lista">
       <div className={styles.media} aria-hidden="true">
-        <img src={img.blueNight} alt="" />
+        <img src={img.night} alt="" />
         <div className={styles.veil} />
       </div>
 
